@@ -1,5 +1,5 @@
 import { useNavigate } from "react-router-dom";
-import { useState } from "react";
+ import { useState } from "react";
 
 const Login = () => {
 
@@ -26,24 +26,28 @@ const Login = () => {
     <div className="flex justify-center items-center h-screen">
 
       <div className="bg-white p-8 shadow-lg rounded w-96">
-
-        <h2 className="text-2xl font-bold mb-6 text-center">
+        {/* <h2 className="text-2xl font-bold mb-5">Select Login Type</h2>
+        <button onClick={()=>
+          navigate("/student")} className="text-2xl font-bold mb-6 text-center"> Student Login</button>
+        
+        <button onClick={() => navigate("/admin-login")}
+        className="text-2xl font-bold mb-6 text-center">
           Admin Login
-        </h2>
+        </button> */}
 
         <input
           type="email"
           placeholder="Email"
           className="border w-full p-2 mb-4"
           onChange={(e)=>setEmail(e.target.value)}
-        />
+        /> 
 
-        <input
+         <input
           type="password"
           placeholder="Password"
           className="border w-full p-2 mb-4"
           onChange={(e)=>setPassword(e.target.value)}
-        />
+        /> 
 
         <button
           onClick={handleLogin}

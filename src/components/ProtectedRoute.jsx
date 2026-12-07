@@ -1,11 +1,15 @@
 import { Navigate } from "react-router-dom";
 
-const ProtectedRoute = ({ children }) => {
+const ProtectedRoute = ({ children, role }) => {
 
-  const isLoggedIn = localStorage.getItem("admin");
+  if (role === "student") {
+    const student = localStorage.getItem("student");
+    if (!student) return <Navigate to="/student-login" />;
+  }
 
-  if (!isLoggedIn) {
-    return <Navigate to="/login" />;
+  if (role === "admin") {
+    const admin = localStorage.getItem("admin");
+    if (!admin) return <Navigate to="/login" />;
   }
 
   return children;

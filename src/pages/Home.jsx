@@ -1,4 +1,5 @@
 import NoticeCard from "../components/NoticeCard";
+import Notice from "./Notice";
 
 const Home = () => {
   return (
@@ -19,6 +20,7 @@ const Home = () => {
         <button className="mt-6 bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200">
           View Notices
         </button>
+        
 
       </div>
 
@@ -81,11 +83,36 @@ const Home = () => {
               important={true}
             />
 
+{/*             
+    <div>
+      <h1 className="bg-blue-600 w-300 py-2 text-2xl">Footer</h1>
+      <p className="text-xl w-300 bg-amber-300">
+        <h1>Fronted Develop:Abhishek Yadav</h1>
+        <h1>Backend Develop:Yash Gabhale</h1>
+        <h1>Python work:Bhushan Jadhav</h1>
+        <h1>My Sql work:Rahul Singh</h1>
+
+      </p>
+      
+    </div> */}
+
           </div>
 
         </div>
 
       </div>
+        
+    <div>
+      <h1 className="bg-blue-600 w-370 py-2 text-2xl">Footer</h1>
+      <p className="text-xl w-370 bg-amber-300">
+        <h1>Fronted Develop:Abhishek Yadav</h1>
+        <h1>Backend Develop:Yash Gabhale</h1>
+        <h1>Python work & Backend:Bhushan Jadhav</h1>
+        <h1>My Sql work & Fronted:Rahul Singh</h1>
+
+      </p>
+      
+    </div>
 
     </div>
   );
